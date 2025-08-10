@@ -1,0 +1,26 @@
+{
+  "name": "repo-watcher-pro",
+  "version": "2.0.0",
+  "description": "A tool to monitor GitHub repositories and send Discord notifications.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "github",
+    "discord",
+    "watcher",
+    "monitor"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.5",
+    "inquirer": "^9.2.20",
+    "simple-git": "^3.24.0"
+  }
+}
